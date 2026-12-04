@@ -1,0 +1,6793 @@
+[
+  {
+    "ops": 47,
+    "attempts": 47,
+    "first_try_ok": 47,
+    "reconnects": 0,
+    "op_latencies": [
+      0.07461993908509612,
+      0.07232975889928639,
+      0.0724068759009242,
+      0.07261046883650124,
+      0.07232615794055164,
+      0.0723269039299339,
+      0.07215887191705406,
+      0.07217867113649845,
+      0.0715653239749372,
+      0.07185761700384319,
+      0.0724140340462327,
+      0.07239779504016042,
+      0.07547765597701073,
+      0.17946670996025205,
+      0.07210710598155856,
+      0.07239057403057814,
+      0.07329385005868971,
+      0.07226377492770553,
+      0.07236785511486232,
+      0.07265945989638567,
+      0.07207563379779458,
+      0.0717101760674268,
+      0.07178608095273376,
+      0.07177506503649056,
+      0.07208697404712439,
+      0.07210544915869832,
+      0.07287247013300657,
+      0.22147454391233623,
+      0.0721691760700196,
+      0.07206783699803054,
+      0.07296039094217122,
+      0.07280318788252771,
+      0.07199456100352108,
+      0.0730686979368329,
+      0.07184786000289023,
+      0.07212984492070973,
+      0.07208889606408775,
+      0.07342120492830873,
+      0.07242877618409693,
+      0.07268594903871417,
+      0.07222676393575966,
+      0.07186047593131661,
+      0.07194571709260345,
+      0.0718914158642292,
+      0.0718939178623259,
+      0.07214109017513692,
+      0.07265836605802178
+    ],
+    "failed_ops": 0,
+    "switch_refusals": 0,
+    "fence_refusals": 0,
+    "late": 0,
+    "served_A": 33,
+    "served_B": 14,
+    "served_?": 0,
+    "strategy": "req",
+    "mode": "fence",
+    "proxyA": {
+      "closed_conns": 0,
+      "fenced_responses": 2,
+      "generation": 128,
+      "late_responses": 0,
+      "map_fetches": 116,
+      "name": "A",
+      "notifications": 32,
+      "open_client_conns": 1,
+      "pools": {
+        "A": {
+          "failures": 0,
+          "idle": 1,
+          "opened": 1,
+          "reused": 33
+        },
+        "B": {
+          "failures": 0,
+          "idle": 1,
+          "opened": 1,
+          "reused": 14
+        }
+      },
+      "reads": 0,
+      "redirects_absorbed": 0,
+      "requests": 47,
+      "retries": 2,
+      "shards": {
+        "0": {
+          "epoch": 10,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "1": {
+          "epoch": 11,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "2": {
+          "epoch": 12,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "3": {
+          "epoch": 13,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "4": {
+          "epoch": 14,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "5": {
+          "epoch": 15,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "6": {
+          "epoch": 16,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "7": {
+          "epoch": 17,
+          "owner": "A",
+          "phase": "stable"
+        }
+      },
+      "short_circuits": 0,
+      "snapshot_generation": 128,
+      "strategy": "req",
+      "suppressed": 0,
+      "switch_refusals": 0,
+      "timeouts": 0,
+      "upstream_errors": 0,
+      "views": 47,
+      "writes": 47
+    },
+    "ledger": {
+      "control_calls": {
+        "map": 66,
+        "notify": 64,
+        "register": 49,
+        "settle": 48
+      },
+      "double_settles": 0,
+      "drain_deadline": 1.0,
+      "epoch": 17,
+      "epoch_conflicts": 0,
+      "generation": 130,
+      "late_applies": 0,
+      "late_settles": 0,
+      "migrations": [
+        {
+          "direction": "B->A",
+          "duration": 0.1062,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 13,
+              "from": "B",
+              "shard": 3,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1065,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 14,
+              "from": "B",
+              "shard": 4,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1062,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 15,
+              "from": "B",
+              "shard": 5,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.106,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 16,
+              "from": "B",
+              "shard": 6,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1055,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 17,
+              "from": "B",
+              "shard": 7,
+              "to": "A"
+            }
+          ]
+        }
+      ],
+      "mirror_mode": "state-copy",
+      "mirrored": 0,
+      "seal_mode": "fence",
+      "shards": {
+        "0": {
+          "epoch": 10,
+          "history": [
+            {
+              "at": 1421151.901,
+              "epoch": 2,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421152.021,
+              "epoch": 2,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421153.23,
+              "epoch": 10,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421153.335,
+              "epoch": 10,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 0,
+          "target": ""
+        },
+        "1": {
+          "epoch": 11,
+          "history": [
+            {
+              "at": 1421151.901,
+              "epoch": 3,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421152.021,
+              "epoch": 3,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421153.336,
+              "epoch": 11,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421153.463,
+              "epoch": 11,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 1,
+          "target": ""
+        },
+        "2": {
+          "epoch": 12,
+          "history": [
+            {
+              "at": 1421151.901,
+              "epoch": 4,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421152.021,
+              "epoch": 4,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421153.464,
+              "epoch": 12,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421153.568,
+              "epoch": 12,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 2,
+          "target": ""
+        },
+        "3": {
+          "epoch": 13,
+          "history": [
+            {
+              "at": 1421151.901,
+              "epoch": 5,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421152.021,
+              "epoch": 5,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421153.57,
+              "epoch": 13,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421153.675,
+              "epoch": 13,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 3,
+          "target": ""
+        },
+        "4": {
+          "epoch": 14,
+          "history": [
+            {
+              "at": 1421151.901,
+              "epoch": 6,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421152.021,
+              "epoch": 6,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421153.676,
+              "epoch": 14,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421153.781,
+              "epoch": 14,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 4,
+          "target": ""
+        },
+        "5": {
+          "epoch": 15,
+          "history": [
+            {
+              "at": 1421151.901,
+              "epoch": 7,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421152.021,
+              "epoch": 7,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421153.783,
+              "epoch": 15,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421153.887,
+              "epoch": 15,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 5,
+          "target": ""
+        },
+        "6": {
+          "epoch": 16,
+          "history": [
+            {
+              "at": 1421151.901,
+              "epoch": 8,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421152.021,
+              "epoch": 8,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421153.889,
+              "epoch": 16,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421153.993,
+              "epoch": 16,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 6,
+          "target": ""
+        },
+        "7": {
+          "epoch": 17,
+          "history": [
+            {
+              "at": 1421151.901,
+              "epoch": 9,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421152.021,
+              "epoch": 9,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421153.995,
+              "epoch": 17,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421154.099,
+              "epoch": 17,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 7,
+          "target": ""
+        }
+      },
+      "suppressed": 0,
+      "unknown_settles": 0,
+      "view_states": {
+        "settled_applied": 47
+      },
+      "views": 47
+    },
+    "double_applies": [],
+    "p50_ms": 72.3,
+    "p99_ms": 221.5,
+    "mean_ms": 77.9,
+    "torn_down": 0,
+    "ledger_lookups": 116,
+    "upstream_dials": 2,
+    "upstream_reuse": 47
+  },
+  {
+    "ops": 47,
+    "attempts": 47,
+    "first_try_ok": 47,
+    "reconnects": 0,
+    "op_latencies": [
+      0.07269170391373336,
+      0.07343629701063037,
+      0.07197939394973218,
+      0.07231007586233318,
+      0.07215920393355191,
+      0.07281226594932377,
+      0.07177679496817291,
+      0.07184297195635736,
+      0.07179023185744882,
+      0.07178928796201944,
+      0.0721917999908328,
+      0.07258099899627268,
+      0.07547267596237361,
+      0.18041511997580528,
+      0.07266291696578264,
+      0.0727271530777216,
+      0.07254984020255506,
+      0.07279737805947661,
+      0.07237568707205355,
+      0.072239242028445,
+      0.07204078696668148,
+      0.07217696215957403,
+      0.07202417915686965,
+      0.07246242603287101,
+      0.07365393196232617,
+      0.07219485403038561,
+      0.07264849101193249,
+      0.2222332451492548,
+      0.07221238897182047,
+      0.07197750802151859,
+      0.07268835604190826,
+      0.072807322954759,
+      0.07219621096737683,
+      0.07406968693248928,
+      0.07246803096495569,
+      0.07229773793369532,
+      0.07236775406636298,
+      0.07370713981799781,
+      0.07251437893137336,
+      0.07272362313233316,
+      0.07205811887979507,
+      0.07195864990353584,
+      0.07217372697778046,
+      0.07212384091690183,
+      0.07240427611395717,
+      0.07200939510948956,
+      0.07294504414312541
+    ],
+    "failed_ops": 0,
+    "switch_refusals": 0,
+    "fence_refusals": 0,
+    "late": 0,
+    "served_A": 33,
+    "served_B": 14,
+    "served_?": 0,
+    "strategy": "req",
+    "mode": "fence",
+    "proxyA": {
+      "closed_conns": 0,
+      "fenced_responses": 2,
+      "generation": 128,
+      "late_responses": 0,
+      "map_fetches": 116,
+      "name": "A",
+      "notifications": 32,
+      "open_client_conns": 1,
+      "pools": {
+        "A": {
+          "failures": 0,
+          "idle": 1,
+          "opened": 1,
+          "reused": 33
+        },
+        "B": {
+          "failures": 0,
+          "idle": 1,
+          "opened": 1,
+          "reused": 14
+        }
+      },
+      "reads": 0,
+      "redirects_absorbed": 0,
+      "requests": 47,
+      "retries": 2,
+      "shards": {
+        "0": {
+          "epoch": 10,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "1": {
+          "epoch": 11,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "2": {
+          "epoch": 12,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "3": {
+          "epoch": 13,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "4": {
+          "epoch": 14,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "5": {
+          "epoch": 15,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "6": {
+          "epoch": 16,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "7": {
+          "epoch": 17,
+          "owner": "A",
+          "phase": "stable"
+        }
+      },
+      "short_circuits": 0,
+      "snapshot_generation": 128,
+      "strategy": "req",
+      "suppressed": 0,
+      "switch_refusals": 0,
+      "timeouts": 0,
+      "upstream_errors": 0,
+      "views": 47,
+      "writes": 47
+    },
+    "ledger": {
+      "control_calls": {
+        "map": 66,
+        "notify": 64,
+        "register": 49,
+        "settle": 48
+      },
+      "double_settles": 0,
+      "drain_deadline": 1.0,
+      "epoch": 17,
+      "epoch_conflicts": 0,
+      "generation": 130,
+      "late_applies": 0,
+      "late_settles": 0,
+      "migrations": [
+        {
+          "direction": "B->A",
+          "duration": 0.1058,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 13,
+              "from": "B",
+              "shard": 3,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1055,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 14,
+              "from": "B",
+              "shard": 4,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1051,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 15,
+              "from": "B",
+              "shard": 5,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1061,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 16,
+              "from": "B",
+              "shard": 6,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1077,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 17,
+              "from": "B",
+              "shard": 7,
+              "to": "A"
+            }
+          ]
+        }
+      ],
+      "mirror_mode": "state-copy",
+      "mirrored": 0,
+      "seal_mode": "fence",
+      "shards": {
+        "0": {
+          "epoch": 10,
+          "history": [
+            {
+              "at": 1421156.873,
+              "epoch": 2,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421156.991,
+              "epoch": 2,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421158.201,
+              "epoch": 10,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421158.307,
+              "epoch": 10,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 0,
+          "target": ""
+        },
+        "1": {
+          "epoch": 11,
+          "history": [
+            {
+              "at": 1421156.873,
+              "epoch": 3,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421156.991,
+              "epoch": 3,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421158.309,
+              "epoch": 11,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421158.437,
+              "epoch": 11,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 1,
+          "target": ""
+        },
+        "2": {
+          "epoch": 12,
+          "history": [
+            {
+              "at": 1421156.873,
+              "epoch": 4,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421156.991,
+              "epoch": 4,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421158.438,
+              "epoch": 12,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421158.543,
+              "epoch": 12,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 2,
+          "target": ""
+        },
+        "3": {
+          "epoch": 13,
+          "history": [
+            {
+              "at": 1421156.873,
+              "epoch": 5,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421156.991,
+              "epoch": 5,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421158.545,
+              "epoch": 13,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421158.649,
+              "epoch": 13,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 3,
+          "target": ""
+        },
+        "4": {
+          "epoch": 14,
+          "history": [
+            {
+              "at": 1421156.873,
+              "epoch": 6,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421156.991,
+              "epoch": 6,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421158.651,
+              "epoch": 14,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421158.755,
+              "epoch": 14,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 4,
+          "target": ""
+        },
+        "5": {
+          "epoch": 15,
+          "history": [
+            {
+              "at": 1421156.873,
+              "epoch": 7,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421156.991,
+              "epoch": 7,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421158.756,
+              "epoch": 15,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421158.86,
+              "epoch": 15,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 5,
+          "target": ""
+        },
+        "6": {
+          "epoch": 16,
+          "history": [
+            {
+              "at": 1421156.873,
+              "epoch": 8,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421156.991,
+              "epoch": 8,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421158.861,
+              "epoch": 16,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421158.966,
+              "epoch": 16,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 6,
+          "target": ""
+        },
+        "7": {
+          "epoch": 17,
+          "history": [
+            {
+              "at": 1421156.873,
+              "epoch": 9,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421156.991,
+              "epoch": 9,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421158.967,
+              "epoch": 17,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421159.073,
+              "epoch": 17,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 7,
+          "target": ""
+        }
+      },
+      "suppressed": 0,
+      "unknown_settles": 0,
+      "view_states": {
+        "settled_applied": 47
+      },
+      "views": 47
+    },
+    "double_applies": [],
+    "p50_ms": 72.4,
+    "p99_ms": 222.2,
+    "mean_ms": 78.0,
+    "torn_down": 0,
+    "ledger_lookups": 116,
+    "upstream_dials": 2,
+    "upstream_reuse": 47
+  },
+  {
+    "ops": 47,
+    "attempts": 47,
+    "first_try_ok": 47,
+    "reconnects": 0,
+    "op_latencies": [
+      0.07265035016462207,
+      0.07313171797432005,
+      0.07216162490658462,
+      0.07222211617045105,
+      0.07302100188098848,
+      0.07233238406479359,
+      0.07215537107549608,
+      0.07206224789842963,
+      0.07168189506046474,
+      0.07176445703953505,
+      0.07227405696175992,
+      0.07229767693206668,
+      0.07557374588213861,
+      0.1786861668806523,
+      0.07228935207240283,
+      0.07258725678548217,
+      0.07225304492749274,
+      0.07205238402821124,
+      0.07238509994931519,
+      0.07190123689360917,
+      0.07214945089071989,
+      0.07183262100443244,
+      0.07185014802962542,
+      0.07195681915618479,
+      0.07227009488269687,
+      0.07177123916335404,
+      0.0721511309966445,
+      0.22190358908846974,
+      0.07434939011000097,
+      0.07255581393837929,
+      0.07345180190168321,
+      0.07314888713881373,
+      0.07218528399243951,
+      0.07290861406363547,
+      0.07234896486625075,
+      0.07226762920618057,
+      0.07197110098786652,
+      0.07233300688676536,
+      0.07201728713698685,
+      0.072060267906636,
+      0.07168010319583118,
+      0.07208563713356853,
+      0.0723504270426929,
+      0.07231686799786985,
+      0.0721172799821943,
+      0.07223731395788491,
+      0.07235508598387241
+    ],
+    "failed_ops": 0,
+    "switch_refusals": 0,
+    "fence_refusals": 0,
+    "late": 0,
+    "served_A": 33,
+    "served_B": 14,
+    "served_?": 0,
+    "strategy": "req",
+    "mode": "fence",
+    "proxyA": {
+      "closed_conns": 0,
+      "fenced_responses": 2,
+      "generation": 128,
+      "late_responses": 0,
+      "map_fetches": 116,
+      "name": "A",
+      "notifications": 32,
+      "open_client_conns": 1,
+      "pools": {
+        "A": {
+          "failures": 0,
+          "idle": 1,
+          "opened": 1,
+          "reused": 33
+        },
+        "B": {
+          "failures": 0,
+          "idle": 1,
+          "opened": 1,
+          "reused": 14
+        }
+      },
+      "reads": 0,
+      "redirects_absorbed": 0,
+      "requests": 47,
+      "retries": 2,
+      "shards": {
+        "0": {
+          "epoch": 10,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "1": {
+          "epoch": 11,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "2": {
+          "epoch": 12,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "3": {
+          "epoch": 13,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "4": {
+          "epoch": 14,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "5": {
+          "epoch": 15,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "6": {
+          "epoch": 16,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "7": {
+          "epoch": 17,
+          "owner": "A",
+          "phase": "stable"
+        }
+      },
+      "short_circuits": 0,
+      "snapshot_generation": 128,
+      "strategy": "req",
+      "suppressed": 0,
+      "switch_refusals": 0,
+      "timeouts": 0,
+      "upstream_errors": 0,
+      "views": 47,
+      "writes": 47
+    },
+    "ledger": {
+      "control_calls": {
+        "map": 66,
+        "notify": 64,
+        "register": 49,
+        "settle": 48
+      },
+      "double_settles": 0,
+      "drain_deadline": 1.0,
+      "epoch": 17,
+      "epoch_conflicts": 0,
+      "generation": 130,
+      "late_applies": 0,
+      "late_settles": 0,
+      "migrations": [
+        {
+          "direction": "B->A",
+          "duration": 0.1076,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 13,
+              "from": "B",
+              "shard": 3,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1093,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 14,
+              "from": "B",
+              "shard": 4,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1066,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 15,
+              "from": "B",
+              "shard": 5,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1073,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 16,
+              "from": "B",
+              "shard": 6,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1079,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 17,
+              "from": "B",
+              "shard": 7,
+              "to": "A"
+            }
+          ]
+        }
+      ],
+      "mirror_mode": "state-copy",
+      "mirrored": 0,
+      "seal_mode": "fence",
+      "shards": {
+        "0": {
+          "epoch": 10,
+          "history": [
+            {
+              "at": 1421161.851,
+              "epoch": 2,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421161.971,
+              "epoch": 2,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421163.179,
+              "epoch": 10,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421163.283,
+              "epoch": 10,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 0,
+          "target": ""
+        },
+        "1": {
+          "epoch": 11,
+          "history": [
+            {
+              "at": 1421161.851,
+              "epoch": 3,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421161.971,
+              "epoch": 3,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421163.284,
+              "epoch": 11,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421163.411,
+              "epoch": 11,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 1,
+          "target": ""
+        },
+        "2": {
+          "epoch": 12,
+          "history": [
+            {
+              "at": 1421161.851,
+              "epoch": 4,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421161.971,
+              "epoch": 4,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421163.413,
+              "epoch": 12,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421163.518,
+              "epoch": 12,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 2,
+          "target": ""
+        },
+        "3": {
+          "epoch": 13,
+          "history": [
+            {
+              "at": 1421161.851,
+              "epoch": 5,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421161.971,
+              "epoch": 5,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421163.52,
+              "epoch": 13,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421163.626,
+              "epoch": 13,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 3,
+          "target": ""
+        },
+        "4": {
+          "epoch": 14,
+          "history": [
+            {
+              "at": 1421161.851,
+              "epoch": 6,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421161.971,
+              "epoch": 6,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421163.627,
+              "epoch": 14,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421163.735,
+              "epoch": 14,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 4,
+          "target": ""
+        },
+        "5": {
+          "epoch": 15,
+          "history": [
+            {
+              "at": 1421161.851,
+              "epoch": 7,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421161.971,
+              "epoch": 7,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421163.737,
+              "epoch": 15,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421163.842,
+              "epoch": 15,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 5,
+          "target": ""
+        },
+        "6": {
+          "epoch": 16,
+          "history": [
+            {
+              "at": 1421161.851,
+              "epoch": 8,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421161.971,
+              "epoch": 8,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421163.843,
+              "epoch": 16,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421163.949,
+              "epoch": 16,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 6,
+          "target": ""
+        },
+        "7": {
+          "epoch": 17,
+          "history": [
+            {
+              "at": 1421161.851,
+              "epoch": 9,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421161.971,
+              "epoch": 9,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421163.951,
+              "epoch": 17,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421164.057,
+              "epoch": 17,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 7,
+          "target": ""
+        }
+      },
+      "suppressed": 0,
+      "unknown_settles": 0,
+      "view_states": {
+        "settled_applied": 47
+      },
+      "views": 47
+    },
+    "double_applies": [],
+    "p50_ms": 72.3,
+    "p99_ms": 221.9,
+    "mean_ms": 77.8,
+    "torn_down": 0,
+    "ledger_lookups": 116,
+    "upstream_dials": 2,
+    "upstream_reuse": 47
+  },
+  {
+    "ops": 47,
+    "attempts": 47,
+    "first_try_ok": 47,
+    "reconnects": 0,
+    "op_latencies": [
+      0.0730033100116998,
+      0.07271079695783556,
+      0.07309492910280824,
+      0.07229563989676535,
+      0.07253727689385414,
+      0.07240093196742237,
+      0.07220769603736699,
+      0.07204078789800406,
+      0.07175807096064091,
+      0.07211108203046024,
+      0.07263314304873347,
+      0.07377153495326638,
+      0.07712778495624661,
+      0.18029381288215518,
+      0.07182186911813915,
+      0.07275466294959188,
+      0.0722116029355675,
+      0.07343438710086048,
+      0.07286177692003548,
+      0.07293661404401064,
+      0.07253441517241299,
+      0.07218271587044,
+      0.07221275009214878,
+      0.0725163749884814,
+      0.07192244194447994,
+      0.07319128606468439,
+      0.07232225500047207,
+      0.1790290861390531,
+      0.07322786492295563,
+      0.07262252294458449,
+      0.0727961240336299,
+      0.07360979891382158,
+      0.07289185794070363,
+      0.07385611115023494,
+      0.0721619538962841,
+      0.07233683485537767,
+      0.07201572507619858,
+      0.07211176888085902,
+      0.07235775189474225,
+      0.07224899996072054,
+      0.07257361290976405,
+      0.07212060689926147,
+      0.07251335284672678,
+      0.07327767205424607,
+      0.07267847587354481,
+      0.07301574107259512,
+      0.07265373505651951
+    ],
+    "failed_ops": 0,
+    "switch_refusals": 0,
+    "fence_refusals": 0,
+    "late": 0,
+    "served_A": 33,
+    "served_B": 14,
+    "served_?": 0,
+    "strategy": "req",
+    "mode": "drain",
+    "proxyA": {
+      "closed_conns": 0,
+      "fenced_responses": 2,
+      "generation": 127,
+      "late_responses": 0,
+      "map_fetches": 114,
+      "name": "A",
+      "notifications": 32,
+      "open_client_conns": 1,
+      "pools": {
+        "A": {
+          "failures": 0,
+          "idle": 1,
+          "opened": 1,
+          "reused": 33
+        },
+        "B": {
+          "failures": 0,
+          "idle": 1,
+          "opened": 1,
+          "reused": 14
+        }
+      },
+      "reads": 0,
+      "redirects_absorbed": 0,
+      "requests": 47,
+      "retries": 2,
+      "shards": {
+        "0": {
+          "epoch": 10,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "1": {
+          "epoch": 11,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "2": {
+          "epoch": 12,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "3": {
+          "epoch": 13,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "4": {
+          "epoch": 14,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "5": {
+          "epoch": 15,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "6": {
+          "epoch": 16,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "7": {
+          "epoch": 17,
+          "owner": "A",
+          "phase": "stable"
+        }
+      },
+      "short_circuits": 0,
+      "snapshot_generation": 127,
+      "strategy": "req",
+      "suppressed": 0,
+      "switch_refusals": 0,
+      "timeouts": 0,
+      "upstream_errors": 0,
+      "views": 47,
+      "writes": 47
+    },
+    "ledger": {
+      "control_calls": {
+        "map": 65,
+        "notify": 64,
+        "register": 49,
+        "settle": 47
+      },
+      "double_settles": 0,
+      "drain_deadline": 1.0,
+      "epoch": 17,
+      "epoch_conflicts": 0,
+      "generation": 129,
+      "late_applies": 0,
+      "late_settles": 0,
+      "migrations": [
+        {
+          "direction": "B->A",
+          "duration": 0.1056,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 13,
+              "from": "B",
+              "shard": 3,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1071,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 14,
+              "from": "B",
+              "shard": 4,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1064,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 15,
+              "from": "B",
+              "shard": 5,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1061,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 16,
+              "from": "B",
+              "shard": 6,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1052,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 17,
+              "from": "B",
+              "shard": 7,
+              "to": "A"
+            }
+          ]
+        }
+      ],
+      "mirror_mode": "state-copy",
+      "mirrored": 0,
+      "seal_mode": "drain",
+      "shards": {
+        "0": {
+          "epoch": 10,
+          "history": [
+            {
+              "at": 1421166.823,
+              "epoch": 2,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421166.945,
+              "epoch": 2,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421168.156,
+              "epoch": 10,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421168.26,
+              "epoch": 10,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 0,
+          "target": ""
+        },
+        "1": {
+          "epoch": 11,
+          "history": [
+            {
+              "at": 1421166.823,
+              "epoch": 3,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421166.945,
+              "epoch": 3,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421168.261,
+              "epoch": 11,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421168.366,
+              "epoch": 11,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 1,
+          "target": ""
+        },
+        "2": {
+          "epoch": 12,
+          "history": [
+            {
+              "at": 1421166.823,
+              "epoch": 4,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421166.945,
+              "epoch": 4,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421168.368,
+              "epoch": 12,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421168.473,
+              "epoch": 12,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 2,
+          "target": ""
+        },
+        "3": {
+          "epoch": 13,
+          "history": [
+            {
+              "at": 1421166.823,
+              "epoch": 5,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421166.945,
+              "epoch": 5,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421168.474,
+              "epoch": 13,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421168.578,
+              "epoch": 13,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 3,
+          "target": ""
+        },
+        "4": {
+          "epoch": 14,
+          "history": [
+            {
+              "at": 1421166.823,
+              "epoch": 6,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421166.945,
+              "epoch": 6,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421168.579,
+              "epoch": 14,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421168.685,
+              "epoch": 14,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 4,
+          "target": ""
+        },
+        "5": {
+          "epoch": 15,
+          "history": [
+            {
+              "at": 1421166.823,
+              "epoch": 7,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421166.945,
+              "epoch": 7,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421168.687,
+              "epoch": 15,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421168.792,
+              "epoch": 15,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 5,
+          "target": ""
+        },
+        "6": {
+          "epoch": 16,
+          "history": [
+            {
+              "at": 1421166.823,
+              "epoch": 8,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421166.945,
+              "epoch": 8,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421168.793,
+              "epoch": 16,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421168.898,
+              "epoch": 16,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 6,
+          "target": ""
+        },
+        "7": {
+          "epoch": 17,
+          "history": [
+            {
+              "at": 1421166.823,
+              "epoch": 9,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421166.945,
+              "epoch": 9,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421168.899,
+              "epoch": 17,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421169.003,
+              "epoch": 17,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 7,
+          "target": ""
+        }
+      },
+      "suppressed": 0,
+      "unknown_settles": 0,
+      "view_states": {
+        "settled_applied": 47
+      },
+      "views": 47
+    },
+    "double_applies": [],
+    "p50_ms": 72.6,
+    "p99_ms": 180.3,
+    "mean_ms": 77.3,
+    "torn_down": 0,
+    "ledger_lookups": 114,
+    "upstream_dials": 2,
+    "upstream_reuse": 47
+  },
+  {
+    "ops": 49,
+    "attempts": 49,
+    "first_try_ok": 49,
+    "reconnects": 0,
+    "op_latencies": [
+      0.07213297206908464,
+      0.07347239600494504,
+      0.07224479597061872,
+      0.07214285200461745,
+      0.07280843518674374,
+      0.07248089089989662,
+      0.07203494501300156,
+      0.07202584389597178,
+      0.07195600983686745,
+      0.07178983185440302,
+      0.0720704949926585,
+      0.07222160301171243,
+      0.0764606969896704,
+      0.17852718499489129,
+      0.07257526507601142,
+      0.07217744900844991,
+      0.07213874184526503,
+      0.07254102290607989,
+      0.07307997299358249,
+      0.07239798200316727,
+      0.0718464960809797,
+      0.07168721198104322,
+      0.07194125303067267,
+      0.0718673539813608,
+      0.07248806906864047,
+      0.07191382604651153,
+      0.07231488800607622,
+      0.07369997794739902,
+      0.11442977585829794,
+      0.07398790493607521,
+      0.07304355991072953,
+      0.07322231400758028,
+      0.07297426904551685,
+      0.07247753301635385,
+      0.07199895707890391,
+      0.07244181493297219,
+      0.07223510998301208,
+      0.07204941613599658,
+      0.07306374190375209,
+      0.0719864210113883,
+      0.0724837591405958,
+      0.07195485499687493,
+      0.07212684187106788,
+      0.07228016387671232,
+      0.07196628395467997,
+      0.07220833096653223,
+      0.07193689607083797,
+      0.07240753411315382,
+      0.07195493998005986
+    ],
+    "failed_ops": 0,
+    "switch_refusals": 0,
+    "fence_refusals": 0,
+    "late": 0,
+    "served_A": 34,
+    "served_B": 15,
+    "served_?": 0,
+    "strategy": "req",
+    "mode": "drain",
+    "proxyA": {
+      "closed_conns": 0,
+      "fenced_responses": 2,
+      "generation": 131,
+      "late_responses": 0,
+      "map_fetches": 112,
+      "name": "A",
+      "notifications": 32,
+      "open_client_conns": 1,
+      "pools": {
+        "A": {
+          "failures": 0,
+          "idle": 1,
+          "opened": 1,
+          "reused": 34
+        },
+        "B": {
+          "failures": 0,
+          "idle": 1,
+          "opened": 1,
+          "reused": 15
+        }
+      },
+      "reads": 0,
+      "redirects_absorbed": 0,
+      "requests": 49,
+      "retries": 2,
+      "shards": {
+        "0": {
+          "epoch": 10,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "1": {
+          "epoch": 11,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "2": {
+          "epoch": 12,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "3": {
+          "epoch": 13,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "4": {
+          "epoch": 14,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "5": {
+          "epoch": 15,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "6": {
+          "epoch": 16,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "7": {
+          "epoch": 17,
+          "owner": "A",
+          "phase": "stable"
+        }
+      },
+      "short_circuits": 0,
+      "snapshot_generation": 131,
+      "strategy": "req",
+      "suppressed": 0,
+      "switch_refusals": 0,
+      "timeouts": 0,
+      "upstream_errors": 0,
+      "views": 49,
+      "writes": 49
+    },
+    "ledger": {
+      "control_calls": {
+        "map": 64,
+        "notify": 64,
+        "register": 51,
+        "settle": 49
+      },
+      "double_settles": 0,
+      "drain_deadline": 1.0,
+      "epoch": 17,
+      "epoch_conflicts": 0,
+      "generation": 133,
+      "late_applies": 0,
+      "late_settles": 0,
+      "migrations": [
+        {
+          "direction": "B->A",
+          "duration": 0.1079,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 13,
+              "from": "B",
+              "shard": 3,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1067,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 14,
+              "from": "B",
+              "shard": 4,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1067,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 15,
+              "from": "B",
+              "shard": 5,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1069,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 16,
+              "from": "B",
+              "shard": 6,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1057,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 17,
+              "from": "B",
+              "shard": 7,
+              "to": "A"
+            }
+          ]
+        }
+      ],
+      "mirror_mode": "state-copy",
+      "mirrored": 0,
+      "seal_mode": "drain",
+      "shards": {
+        "0": {
+          "epoch": 10,
+          "history": [
+            {
+              "at": 1421171.767,
+              "epoch": 2,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421171.889,
+              "epoch": 2,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421173.097,
+              "epoch": 10,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421173.201,
+              "epoch": 10,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 0,
+          "target": ""
+        },
+        "1": {
+          "epoch": 11,
+          "history": [
+            {
+              "at": 1421171.767,
+              "epoch": 3,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421171.889,
+              "epoch": 3,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421173.202,
+              "epoch": 11,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421173.329,
+              "epoch": 11,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 1,
+          "target": ""
+        },
+        "2": {
+          "epoch": 12,
+          "history": [
+            {
+              "at": 1421171.767,
+              "epoch": 4,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421171.889,
+              "epoch": 4,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421173.33,
+              "epoch": 12,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421173.434,
+              "epoch": 12,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 2,
+          "target": ""
+        },
+        "3": {
+          "epoch": 13,
+          "history": [
+            {
+              "at": 1421171.767,
+              "epoch": 5,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421171.889,
+              "epoch": 5,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421173.436,
+              "epoch": 13,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421173.543,
+              "epoch": 13,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 3,
+          "target": ""
+        },
+        "4": {
+          "epoch": 14,
+          "history": [
+            {
+              "at": 1421171.767,
+              "epoch": 6,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421171.889,
+              "epoch": 6,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421173.544,
+              "epoch": 14,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421173.65,
+              "epoch": 14,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 4,
+          "target": ""
+        },
+        "5": {
+          "epoch": 15,
+          "history": [
+            {
+              "at": 1421171.767,
+              "epoch": 7,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421171.889,
+              "epoch": 7,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421173.651,
+              "epoch": 15,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421173.757,
+              "epoch": 15,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 5,
+          "target": ""
+        },
+        "6": {
+          "epoch": 16,
+          "history": [
+            {
+              "at": 1421171.767,
+              "epoch": 8,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421171.889,
+              "epoch": 8,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421173.758,
+              "epoch": 16,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421173.864,
+              "epoch": 16,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 6,
+          "target": ""
+        },
+        "7": {
+          "epoch": 17,
+          "history": [
+            {
+              "at": 1421171.767,
+              "epoch": 9,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421171.889,
+              "epoch": 9,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421173.865,
+              "epoch": 17,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421173.969,
+              "epoch": 17,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 7,
+          "target": ""
+        }
+      },
+      "suppressed": 0,
+      "unknown_settles": 0,
+      "view_states": {
+        "settled_applied": 49
+      },
+      "views": 49
+    },
+    "double_applies": [],
+    "p50_ms": 72.2,
+    "p99_ms": 178.5,
+    "mean_ms": 75.5,
+    "torn_down": 0,
+    "ledger_lookups": 112,
+    "upstream_dials": 2,
+    "upstream_reuse": 49
+  },
+  {
+    "ops": 48,
+    "attempts": 48,
+    "first_try_ok": 48,
+    "reconnects": 0,
+    "op_latencies": [
+      0.07237187796272337,
+      0.07243031798861921,
+      0.07183330715633929,
+      0.072074273834005,
+      0.07194778393022716,
+      0.07212735107168555,
+      0.07187151885591447,
+      0.07170569011941552,
+      0.07170650199986994,
+      0.07208389299921691,
+      0.07371324789710343,
+      0.07203195104375482,
+      0.07742206985130906,
+      0.17951155919581652,
+      0.07224133517593145,
+      0.07323457999154925,
+      0.07226570090278983,
+      0.07262752880342305,
+      0.07344496296718717,
+      0.07269715308211744,
+      0.07220141706056893,
+      0.07216294598765671,
+      0.07216109498403966,
+      0.07198980287648737,
+      0.07212655409239233,
+      0.07191226095892489,
+      0.07221278408542275,
+      0.07371545792557299,
+      0.11511188698932528,
+      0.07281794096343219,
+      0.07274496601894498,
+      0.07301751594059169,
+      0.07222893508151174,
+      0.07290388597175479,
+      0.0724986910354346,
+      0.07200777693651617,
+      0.07219074596650898,
+      0.07239060802385211,
+      0.0720421769656241,
+      0.07226615701802075,
+      0.07221678015775979,
+      0.07228773692622781,
+      0.07233222504146397,
+      0.07215158315375447,
+      0.07254225900396705,
+      0.07214217586442828,
+      0.07259418000467122,
+      0.07292012800462544
+    ],
+    "failed_ops": 0,
+    "switch_refusals": 0,
+    "fence_refusals": 0,
+    "late": 0,
+    "served_A": 33,
+    "served_B": 15,
+    "served_?": 0,
+    "strategy": "req",
+    "mode": "drain",
+    "proxyA": {
+      "closed_conns": 0,
+      "fenced_responses": 2,
+      "generation": 129,
+      "late_responses": 0,
+      "map_fetches": 110,
+      "name": "A",
+      "notifications": 32,
+      "open_client_conns": 1,
+      "pools": {
+        "A": {
+          "failures": 0,
+          "idle": 1,
+          "opened": 1,
+          "reused": 33
+        },
+        "B": {
+          "failures": 0,
+          "idle": 1,
+          "opened": 1,
+          "reused": 15
+        }
+      },
+      "reads": 0,
+      "redirects_absorbed": 0,
+      "requests": 48,
+      "retries": 2,
+      "shards": {
+        "0": {
+          "epoch": 10,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "1": {
+          "epoch": 11,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "2": {
+          "epoch": 12,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "3": {
+          "epoch": 13,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "4": {
+          "epoch": 14,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "5": {
+          "epoch": 15,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "6": {
+          "epoch": 16,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "7": {
+          "epoch": 17,
+          "owner": "A",
+          "phase": "stable"
+        }
+      },
+      "short_circuits": 0,
+      "snapshot_generation": 129,
+      "strategy": "req",
+      "suppressed": 0,
+      "switch_refusals": 0,
+      "timeouts": 0,
+      "upstream_errors": 0,
+      "views": 48,
+      "writes": 48
+    },
+    "ledger": {
+      "control_calls": {
+        "map": 63,
+        "notify": 64,
+        "register": 50,
+        "settle": 48
+      },
+      "double_settles": 0,
+      "drain_deadline": 1.0,
+      "epoch": 17,
+      "epoch_conflicts": 0,
+      "generation": 131,
+      "late_applies": 0,
+      "late_settles": 0,
+      "migrations": [
+        {
+          "direction": "B->A",
+          "duration": 0.1067,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 13,
+              "from": "B",
+              "shard": 3,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1084,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 14,
+              "from": "B",
+              "shard": 4,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.105,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 15,
+              "from": "B",
+              "shard": 5,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1061,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 16,
+              "from": "B",
+              "shard": 6,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1059,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 17,
+              "from": "B",
+              "shard": 7,
+              "to": "A"
+            }
+          ]
+        }
+      ],
+      "mirror_mode": "state-copy",
+      "mirrored": 0,
+      "seal_mode": "drain",
+      "shards": {
+        "0": {
+          "epoch": 10,
+          "history": [
+            {
+              "at": 1421176.821,
+              "epoch": 2,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421176.941,
+              "epoch": 2,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421178.151,
+              "epoch": 10,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421178.254,
+              "epoch": 10,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 0,
+          "target": ""
+        },
+        "1": {
+          "epoch": 11,
+          "history": [
+            {
+              "at": 1421176.821,
+              "epoch": 3,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421176.941,
+              "epoch": 3,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421178.256,
+              "epoch": 11,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421178.383,
+              "epoch": 11,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 1,
+          "target": ""
+        },
+        "2": {
+          "epoch": 12,
+          "history": [
+            {
+              "at": 1421176.821,
+              "epoch": 4,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421176.941,
+              "epoch": 4,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421178.384,
+              "epoch": 12,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421178.489,
+              "epoch": 12,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 2,
+          "target": ""
+        },
+        "3": {
+          "epoch": 13,
+          "history": [
+            {
+              "at": 1421176.821,
+              "epoch": 5,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421176.941,
+              "epoch": 5,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421178.49,
+              "epoch": 13,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421178.595,
+              "epoch": 13,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 3,
+          "target": ""
+        },
+        "4": {
+          "epoch": 14,
+          "history": [
+            {
+              "at": 1421176.821,
+              "epoch": 6,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421176.941,
+              "epoch": 6,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421178.597,
+              "epoch": 14,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421178.704,
+              "epoch": 14,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 4,
+          "target": ""
+        },
+        "5": {
+          "epoch": 15,
+          "history": [
+            {
+              "at": 1421176.821,
+              "epoch": 7,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421176.941,
+              "epoch": 7,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421178.705,
+              "epoch": 15,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421178.809,
+              "epoch": 15,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 5,
+          "target": ""
+        },
+        "6": {
+          "epoch": 16,
+          "history": [
+            {
+              "at": 1421176.821,
+              "epoch": 8,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421176.941,
+              "epoch": 8,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421178.81,
+              "epoch": 16,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421178.915,
+              "epoch": 16,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 6,
+          "target": ""
+        },
+        "7": {
+          "epoch": 17,
+          "history": [
+            {
+              "at": 1421176.821,
+              "epoch": 9,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421176.941,
+              "epoch": 9,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421178.916,
+              "epoch": 17,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421179.021,
+              "epoch": 17,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 7,
+          "target": ""
+        }
+      },
+      "suppressed": 0,
+      "unknown_settles": 0,
+      "view_states": {
+        "settled_applied": 48
+      },
+      "views": 48
+    },
+    "double_applies": [],
+    "p50_ms": 72.3,
+    "p99_ms": 179.5,
+    "mean_ms": 75.6,
+    "torn_down": 0,
+    "ledger_lookups": 110,
+    "upstream_dials": 2,
+    "upstream_reuse": 48
+  },
+  {
+    "ops": 48,
+    "attempts": 70,
+    "first_try_ok": 45,
+    "reconnects": 11,
+    "op_latencies": [
+      0.07278898917138577,
+      0.07296982011757791,
+      0.07175265089608729,
+      0.07228886592201889,
+      0.07156349695287645,
+      0.07131817610934377,
+      0.0712428807746619,
+      0.07126355404034257,
+      0.07159698894247413,
+      0.0719700341578573,
+      0.07168154302053154,
+      0.07173886196687818,
+      0.07149607804603875,
+      0.055080587044358253,
+      0.10811419505625963,
+      0.0712444509845227,
+      0.07178059592843056,
+      0.07103217719122767,
+      0.07133187795989215,
+      0.0712293260730803,
+      0.07150019495747983,
+      0.07262731296941638,
+      0.07191817322745919,
+      0.07141207298263907,
+      0.07166012586094439,
+      0.07178028696216643,
+      0.07143876398913562,
+      0.07239161501638591,
+      0.07657695887610316,
+      0.11670593591406941,
+      0.07236065017059445,
+      0.07284071808680892,
+      0.07232898892834783,
+      0.07238836493343115,
+      0.0723547029774636,
+      0.07159087900072336,
+      0.07186813303269446,
+      0.07202394981868565,
+      0.07122989115305245,
+      0.07187473005615175,
+      0.07123528700321913,
+      0.07125495211221278,
+      0.07245019194670022,
+      0.07105201901867986,
+      0.07142927497625351,
+      0.07119686296209693,
+      0.0714600330684334,
+      0.073009466053918,
+      0.07188242091797292,
+      0.0723333340138197
+    ],
+    "failed_ops": 2,
+    "switch_refusals": 5,
+    "fence_refusals": 17,
+    "late": 0,
+    "served_A": 34,
+    "served_B": 14,
+    "served_?": 0,
+    "strategy": "conn",
+    "mode": "fence",
+    "proxyA": {
+      "closed_conns": 32,
+      "fenced_responses": 18,
+      "generation": 133,
+      "late_responses": 0,
+      "map_fetches": 50,
+      "name": "A",
+      "notifications": 32,
+      "open_client_conns": 1,
+      "pools": {
+        "A": {
+          "failures": 0,
+          "idle": 1,
+          "opened": 1,
+          "reused": 41
+        },
+        "B": {
+          "failures": 0,
+          "idle": 1,
+          "opened": 1,
+          "reused": 23
+        }
+      },
+      "reads": 0,
+      "redirects_absorbed": 0,
+      "requests": 70,
+      "retries": 0,
+      "shards": {
+        "0": {
+          "epoch": 10,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "1": {
+          "epoch": 11,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "2": {
+          "epoch": 12,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "3": {
+          "epoch": 13,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "4": {
+          "epoch": 14,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "5": {
+          "epoch": 15,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "6": {
+          "epoch": 16,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "7": {
+          "epoch": 17,
+          "owner": "A",
+          "phase": "stable"
+        }
+      },
+      "short_circuits": 16,
+      "snapshot_generation": 133,
+      "strategy": "conn",
+      "suppressed": 0,
+      "switch_refusals": 4,
+      "timeouts": 0,
+      "upstream_errors": 0,
+      "views": 50,
+      "writes": 70
+    },
+    "ledger": {
+      "control_calls": {
+        "map": 100,
+        "notify": 64,
+        "register": 66,
+        "settle": 49
+      },
+      "double_settles": 0,
+      "drain_deadline": 1.0,
+      "epoch": 17,
+      "epoch_conflicts": 0,
+      "generation": 133,
+      "late_applies": 0,
+      "late_settles": 0,
+      "migrations": [
+        {
+          "direction": "B->A",
+          "duration": 0.1087,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 13,
+              "from": "B",
+              "shard": 3,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1087,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 14,
+              "from": "B",
+              "shard": 4,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1078,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 15,
+              "from": "B",
+              "shard": 5,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1068,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 16,
+              "from": "B",
+              "shard": 6,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1064,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 17,
+              "from": "B",
+              "shard": 7,
+              "to": "A"
+            }
+          ]
+        }
+      ],
+      "mirror_mode": "state-copy",
+      "mirrored": 0,
+      "seal_mode": "fence",
+      "shards": {
+        "0": {
+          "epoch": 10,
+          "history": [
+            {
+              "at": 1421181.784,
+              "epoch": 2,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421181.903,
+              "epoch": 2,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421183.113,
+              "epoch": 10,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421183.218,
+              "epoch": 10,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 0,
+          "target": ""
+        },
+        "1": {
+          "epoch": 11,
+          "history": [
+            {
+              "at": 1421181.784,
+              "epoch": 3,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421181.903,
+              "epoch": 3,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421183.219,
+              "epoch": 11,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421183.336,
+              "epoch": 11,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 1,
+          "target": ""
+        },
+        "2": {
+          "epoch": 12,
+          "history": [
+            {
+              "at": 1421181.784,
+              "epoch": 4,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421181.903,
+              "epoch": 4,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421183.337,
+              "epoch": 12,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421183.442,
+              "epoch": 12,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 2,
+          "target": ""
+        },
+        "3": {
+          "epoch": 13,
+          "history": [
+            {
+              "at": 1421181.784,
+              "epoch": 5,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421181.903,
+              "epoch": 5,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421183.444,
+              "epoch": 13,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421183.55,
+              "epoch": 13,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 3,
+          "target": ""
+        },
+        "4": {
+          "epoch": 14,
+          "history": [
+            {
+              "at": 1421181.784,
+              "epoch": 6,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421181.903,
+              "epoch": 6,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421183.552,
+              "epoch": 14,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421183.659,
+              "epoch": 14,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 4,
+          "target": ""
+        },
+        "5": {
+          "epoch": 15,
+          "history": [
+            {
+              "at": 1421181.784,
+              "epoch": 7,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421181.903,
+              "epoch": 7,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421183.661,
+              "epoch": 15,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421183.767,
+              "epoch": 15,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 5,
+          "target": ""
+        },
+        "6": {
+          "epoch": 16,
+          "history": [
+            {
+              "at": 1421181.784,
+              "epoch": 8,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421181.903,
+              "epoch": 8,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421183.769,
+              "epoch": 16,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421183.874,
+              "epoch": 16,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 6,
+          "target": ""
+        },
+        "7": {
+          "epoch": 17,
+          "history": [
+            {
+              "at": 1421181.784,
+              "epoch": 9,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421181.903,
+              "epoch": 9,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421183.876,
+              "epoch": 17,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421183.981,
+              "epoch": 17,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 7,
+          "target": ""
+        }
+      },
+      "suppressed": 0,
+      "unknown_settles": 0,
+      "view_states": {
+        "settled_applied": 48,
+        "settled_refused": 1
+      },
+      "views": 49
+    },
+    "double_applies": [],
+    "p50_ms": 71.7,
+    "p99_ms": 116.7,
+    "mean_ms": 73.2,
+    "torn_down": 32,
+    "ledger_lookups": 50,
+    "upstream_dials": 2,
+    "upstream_reuse": 64
+  },
+  {
+    "ops": 47,
+    "attempts": 69,
+    "first_try_ok": 44,
+    "reconnects": 11,
+    "op_latencies": [
+      0.07226131204515696,
+      0.07194752292707562,
+      0.07137478608638048,
+      0.07113804621621966,
+      0.07146126101724803,
+      0.07165839383378625,
+      0.07118448778055608,
+      0.07101852702908218,
+      0.0715743110049516,
+      0.07206092705018818,
+      0.07166630495339632,
+      0.0720684309490025,
+      0.0718641048297286,
+      0.05540773016400635,
+      0.1178271600510925,
+      0.07188491802662611,
+      0.07219315110705793,
+      0.07179781119339168,
+      0.07132255402393639,
+      0.07145472499541938,
+      0.07161584310233593,
+      0.07150972681120038,
+      0.07139711710624397,
+      0.07132970285601914,
+      0.07154968986287713,
+      0.07361861900426447,
+      0.07147136703133583,
+      0.0720150179695338,
+      0.07727196696214378,
+      0.10477096890099347,
+      0.07345848996192217,
+      0.07337662996724248,
+      0.07168295094743371,
+      0.07273779693059623,
+      0.07244129618629813,
+      0.07162906508892775,
+      0.07202449603937566,
+      0.07206646702252328,
+      0.07210042886435986,
+      0.07192809996195138,
+      0.07212536013685167,
+      0.07201400399208069,
+      0.07206858904100955,
+      0.0712108020670712,
+      0.0716084090527147,
+      0.07112357998266816,
+      0.07328377617523074,
+      0.0729055111296475,
+      0.07191633200272918
+    ],
+    "failed_ops": 2,
+    "switch_refusals": 5,
+    "fence_refusals": 17,
+    "late": 0,
+    "served_A": 33,
+    "served_B": 14,
+    "served_?": 0,
+    "strategy": "conn",
+    "mode": "fence",
+    "proxyA": {
+      "closed_conns": 32,
+      "fenced_responses": 18,
+      "generation": 132,
+      "late_responses": 0,
+      "map_fetches": 49,
+      "name": "A",
+      "notifications": 32,
+      "open_client_conns": 1,
+      "pools": {
+        "A": {
+          "failures": 0,
+          "idle": 1,
+          "opened": 1,
+          "reused": 41
+        },
+        "B": {
+          "failures": 0,
+          "idle": 1,
+          "opened": 1,
+          "reused": 22
+        }
+      },
+      "reads": 0,
+      "redirects_absorbed": 0,
+      "requests": 69,
+      "retries": 0,
+      "shards": {
+        "0": {
+          "epoch": 10,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "1": {
+          "epoch": 11,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "2": {
+          "epoch": 12,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "3": {
+          "epoch": 13,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "4": {
+          "epoch": 14,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "5": {
+          "epoch": 15,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "6": {
+          "epoch": 16,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "7": {
+          "epoch": 17,
+          "owner": "A",
+          "phase": "stable"
+        }
+      },
+      "short_circuits": 16,
+      "snapshot_generation": 132,
+      "strategy": "conn",
+      "suppressed": 0,
+      "switch_refusals": 4,
+      "timeouts": 0,
+      "upstream_errors": 0,
+      "views": 49,
+      "writes": 69
+    },
+    "ledger": {
+      "control_calls": {
+        "map": 98,
+        "notify": 64,
+        "register": 65,
+        "settle": 49
+      },
+      "double_settles": 0,
+      "drain_deadline": 1.0,
+      "epoch": 17,
+      "epoch_conflicts": 0,
+      "generation": 132,
+      "late_applies": 0,
+      "late_settles": 0,
+      "migrations": [
+        {
+          "direction": "B->A",
+          "duration": 0.1057,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 13,
+              "from": "B",
+              "shard": 3,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1054,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 14,
+              "from": "B",
+              "shard": 4,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1061,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 15,
+              "from": "B",
+              "shard": 5,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1057,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 16,
+              "from": "B",
+              "shard": 6,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.106,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 17,
+              "from": "B",
+              "shard": 7,
+              "to": "A"
+            }
+          ]
+        }
+      ],
+      "mirror_mode": "state-copy",
+      "mirrored": 0,
+      "seal_mode": "fence",
+      "shards": {
+        "0": {
+          "epoch": 10,
+          "history": [
+            {
+              "at": 1421186.825,
+              "epoch": 2,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421186.944,
+              "epoch": 2,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421188.154,
+              "epoch": 10,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421188.258,
+              "epoch": 10,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 0,
+          "target": ""
+        },
+        "1": {
+          "epoch": 11,
+          "history": [
+            {
+              "at": 1421186.825,
+              "epoch": 3,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421186.944,
+              "epoch": 3,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421188.26,
+              "epoch": 11,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421188.376,
+              "epoch": 11,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 1,
+          "target": ""
+        },
+        "2": {
+          "epoch": 12,
+          "history": [
+            {
+              "at": 1421186.825,
+              "epoch": 4,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421186.944,
+              "epoch": 4,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421188.377,
+              "epoch": 12,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421188.482,
+              "epoch": 12,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 2,
+          "target": ""
+        },
+        "3": {
+          "epoch": 13,
+          "history": [
+            {
+              "at": 1421186.825,
+              "epoch": 5,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421186.944,
+              "epoch": 5,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421188.483,
+              "epoch": 13,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421188.587,
+              "epoch": 13,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 3,
+          "target": ""
+        },
+        "4": {
+          "epoch": 14,
+          "history": [
+            {
+              "at": 1421186.825,
+              "epoch": 6,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421186.944,
+              "epoch": 6,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421188.588,
+              "epoch": 14,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421188.693,
+              "epoch": 14,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 4,
+          "target": ""
+        },
+        "5": {
+          "epoch": 15,
+          "history": [
+            {
+              "at": 1421186.825,
+              "epoch": 7,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421186.944,
+              "epoch": 7,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421188.694,
+              "epoch": 15,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421188.799,
+              "epoch": 15,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 5,
+          "target": ""
+        },
+        "6": {
+          "epoch": 16,
+          "history": [
+            {
+              "at": 1421186.825,
+              "epoch": 8,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421186.944,
+              "epoch": 8,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421188.8,
+              "epoch": 16,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421188.904,
+              "epoch": 16,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 6,
+          "target": ""
+        },
+        "7": {
+          "epoch": 17,
+          "history": [
+            {
+              "at": 1421186.825,
+              "epoch": 9,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421186.944,
+              "epoch": 9,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421188.905,
+              "epoch": 17,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421189.01,
+              "epoch": 17,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 7,
+          "target": ""
+        }
+      },
+      "suppressed": 0,
+      "unknown_settles": 0,
+      "view_states": {
+        "settled_applied": 47,
+        "settled_refused": 1
+      },
+      "views": 48
+    },
+    "double_applies": [],
+    "p50_ms": 71.9,
+    "p99_ms": 117.8,
+    "mean_ms": 73.3,
+    "torn_down": 32,
+    "ledger_lookups": 49,
+    "upstream_dials": 2,
+    "upstream_reuse": 63
+  },
+  {
+    "ops": 48,
+    "attempts": 70,
+    "first_try_ok": 44,
+    "reconnects": 11,
+    "op_latencies": [
+      0.07268838002346456,
+      0.07291258801706135,
+      0.07193296402692795,
+      0.07199577102437615,
+      0.07212374499067664,
+      0.07328568212687969,
+      0.07122696097940207,
+      0.07125308807007968,
+      0.072058348916471,
+      0.07298182090744376,
+      0.07160984282381833,
+      0.07227628491818905,
+      0.07593906298279762,
+      0.05471962783485651,
+      0.11058298288844526,
+      0.07184194796718657,
+      0.07150337402708828,
+      0.07217916613444686,
+      0.07145093707367778,
+      0.07135531399399042,
+      0.07151346700266004,
+      0.07206137618049979,
+      0.07215513312257826,
+      0.07173314108513296,
+      0.07206499297171831,
+      0.07170962286181748,
+      0.07304048491641879,
+      0.07385039003565907,
+      0.07550983014516532,
+      0.10718243196606636,
+      0.07232163404114544,
+      0.07348327012732625,
+      0.07242320501245558,
+      0.07262596092186868,
+      0.07290861196815968,
+      0.07214102684520185,
+      0.07327320799231529,
+      0.07322591496631503,
+      0.07108343089930713,
+      0.07133206096477807,
+      0.07129460200667381,
+      0.07151618204079568,
+      0.07251774589531124,
+      0.07132874196395278,
+      0.07133037596940994,
+      0.07113866019062698,
+      0.0719828731380403,
+      0.07162688788957894,
+      0.07134533696807921,
+      0.07161712809465826
+    ],
+    "failed_ops": 2,
+    "switch_refusals": 6,
+    "fence_refusals": 16,
+    "late": 0,
+    "served_A": 34,
+    "served_B": 14,
+    "served_?": 0,
+    "strategy": "conn",
+    "mode": "fence",
+    "proxyA": {
+      "closed_conns": 32,
+      "fenced_responses": 18,
+      "generation": 135,
+      "late_responses": 0,
+      "map_fetches": 50,
+      "name": "A",
+      "notifications": 32,
+      "open_client_conns": 1,
+      "pools": {
+        "A": {
+          "failures": 0,
+          "idle": 1,
+          "opened": 1,
+          "reused": 41
+        },
+        "B": {
+          "failures": 0,
+          "idle": 1,
+          "opened": 1,
+          "reused": 23
+        }
+      },
+      "reads": 0,
+      "redirects_absorbed": 0,
+      "requests": 70,
+      "retries": 0,
+      "shards": {
+        "0": {
+          "epoch": 10,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "1": {
+          "epoch": 11,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "2": {
+          "epoch": 12,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "3": {
+          "epoch": 13,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "4": {
+          "epoch": 14,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "5": {
+          "epoch": 15,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "6": {
+          "epoch": 16,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "7": {
+          "epoch": 17,
+          "owner": "A",
+          "phase": "stable"
+        }
+      },
+      "short_circuits": 16,
+      "snapshot_generation": 135,
+      "strategy": "conn",
+      "suppressed": 0,
+      "switch_refusals": 4,
+      "timeouts": 0,
+      "upstream_errors": 0,
+      "views": 50,
+      "writes": 70
+    },
+    "ledger": {
+      "control_calls": {
+        "map": 100,
+        "notify": 64,
+        "register": 66,
+        "settle": 51
+      },
+      "double_settles": 0,
+      "drain_deadline": 1.0,
+      "epoch": 17,
+      "epoch_conflicts": 0,
+      "generation": 135,
+      "late_applies": 0,
+      "late_settles": 0,
+      "migrations": [
+        {
+          "direction": "B->A",
+          "duration": 0.1059,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 13,
+              "from": "B",
+              "shard": 3,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1078,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 14,
+              "from": "B",
+              "shard": 4,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1065,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 15,
+              "from": "B",
+              "shard": 5,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1062,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 16,
+              "from": "B",
+              "shard": 6,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1077,
+          "mode": "fence",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "fence",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 17,
+              "from": "B",
+              "shard": 7,
+              "to": "A"
+            }
+          ]
+        }
+      ],
+      "mirror_mode": "state-copy",
+      "mirrored": 0,
+      "seal_mode": "fence",
+      "shards": {
+        "0": {
+          "epoch": 10,
+          "history": [
+            {
+              "at": 1421191.776,
+              "epoch": 2,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421191.895,
+              "epoch": 2,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421193.105,
+              "epoch": 10,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421193.209,
+              "epoch": 10,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 0,
+          "target": ""
+        },
+        "1": {
+          "epoch": 11,
+          "history": [
+            {
+              "at": 1421191.776,
+              "epoch": 3,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421191.895,
+              "epoch": 3,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421193.21,
+              "epoch": 11,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421193.336,
+              "epoch": 11,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 1,
+          "target": ""
+        },
+        "2": {
+          "epoch": 12,
+          "history": [
+            {
+              "at": 1421191.776,
+              "epoch": 4,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421191.895,
+              "epoch": 4,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421193.337,
+              "epoch": 12,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421193.444,
+              "epoch": 12,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 2,
+          "target": ""
+        },
+        "3": {
+          "epoch": 13,
+          "history": [
+            {
+              "at": 1421191.776,
+              "epoch": 5,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421191.895,
+              "epoch": 5,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421193.445,
+              "epoch": 13,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421193.549,
+              "epoch": 13,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 3,
+          "target": ""
+        },
+        "4": {
+          "epoch": 14,
+          "history": [
+            {
+              "at": 1421191.776,
+              "epoch": 6,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421191.895,
+              "epoch": 6,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421193.551,
+              "epoch": 14,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421193.657,
+              "epoch": 14,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 4,
+          "target": ""
+        },
+        "5": {
+          "epoch": 15,
+          "history": [
+            {
+              "at": 1421191.776,
+              "epoch": 7,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421191.895,
+              "epoch": 7,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421193.659,
+              "epoch": 15,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421193.764,
+              "epoch": 15,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 5,
+          "target": ""
+        },
+        "6": {
+          "epoch": 16,
+          "history": [
+            {
+              "at": 1421191.776,
+              "epoch": 8,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421191.895,
+              "epoch": 8,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421193.765,
+              "epoch": 16,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421193.87,
+              "epoch": 16,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 6,
+          "target": ""
+        },
+        "7": {
+          "epoch": 17,
+          "history": [
+            {
+              "at": 1421191.776,
+              "epoch": 9,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421191.895,
+              "epoch": 9,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421193.871,
+              "epoch": 17,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421193.977,
+              "epoch": 17,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 7,
+          "target": ""
+        }
+      },
+      "suppressed": 0,
+      "unknown_settles": 0,
+      "view_states": {
+        "settled_applied": 48,
+        "settled_refused": 1
+      },
+      "views": 49
+    },
+    "double_applies": [],
+    "p50_ms": 72.1,
+    "p99_ms": 110.6,
+    "mean_ms": 73.3,
+    "torn_down": 32,
+    "ledger_lookups": 50,
+    "upstream_dials": 2,
+    "upstream_reuse": 64
+  },
+  {
+    "ops": 48,
+    "attempts": 65,
+    "first_try_ok": 45,
+    "reconnects": 11,
+    "op_latencies": [
+      0.07275917590595782,
+      0.07221255195327103,
+      0.07323435880243778,
+      0.07157873292453587,
+      0.07131264708004892,
+      0.07141610188409686,
+      0.07120863115414977,
+      0.07103867991827428,
+      0.07205925602465868,
+      0.07292913598939776,
+      0.07191543909721076,
+      0.07143735000863671,
+      0.07203807984478772,
+      0.05944314296357334,
+      0.11785665294155478,
+      0.07153135887347162,
+      0.07161970902234316,
+      0.0719172430690378,
+      0.07141830585896969,
+      0.07176488102413714,
+      0.07130495295859873,
+      0.07125125802122056,
+      0.07206988311372697,
+      0.0712737690191716,
+      0.07142678089439869,
+      0.07164566684514284,
+      0.07144597708247602,
+      0.07438869401812553,
+      0.07286516204476357,
+      0.11590137309394777,
+      0.07290955795906484,
+      0.07235369109548628,
+      0.07248504483141005,
+      0.07310956600122154,
+      0.07224590401165187,
+      0.07224518293514848,
+      0.07134509482420981,
+      0.07123588118702173,
+      0.07247036602348089,
+      0.07122526993043721,
+      0.07171578705310822,
+      0.07159946393221617,
+      0.0717376908287406,
+      0.07286734110675752,
+      0.07092502200976014,
+      0.07132310303859413,
+      0.07124087517149746,
+      0.071637260960415,
+      0.07206225208938122
+    ],
+    "failed_ops": 1,
+    "switch_refusals": 4,
+    "fence_refusals": 13,
+    "late": 0,
+    "served_A": 33,
+    "served_B": 15,
+    "served_?": 0,
+    "strategy": "conn",
+    "mode": "drain",
+    "proxyA": {
+      "closed_conns": 32,
+      "fenced_responses": 13,
+      "generation": 133,
+      "late_responses": 0,
+      "map_fetches": 49,
+      "name": "A",
+      "notifications": 32,
+      "open_client_conns": 1,
+      "pools": {
+        "A": {
+          "failures": 0,
+          "idle": 1,
+          "opened": 1,
+          "reused": 41
+        },
+        "B": {
+          "failures": 0,
+          "idle": 1,
+          "opened": 1,
+          "reused": 18
+        }
+      },
+      "reads": 0,
+      "redirects_absorbed": 0,
+      "requests": 65,
+      "retries": 0,
+      "shards": {
+        "0": {
+          "epoch": 10,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "1": {
+          "epoch": 11,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "2": {
+          "epoch": 12,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "3": {
+          "epoch": 13,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "4": {
+          "epoch": 14,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "5": {
+          "epoch": 15,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "6": {
+          "epoch": 16,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "7": {
+          "epoch": 17,
+          "owner": "A",
+          "phase": "stable"
+        }
+      },
+      "short_circuits": 12,
+      "snapshot_generation": 133,
+      "strategy": "conn",
+      "suppressed": 0,
+      "switch_refusals": 4,
+      "timeouts": 0,
+      "upstream_errors": 0,
+      "views": 49,
+      "writes": 65
+    },
+    "ledger": {
+      "control_calls": {
+        "map": 98,
+        "notify": 64,
+        "register": 61,
+        "settle": 50
+      },
+      "double_settles": 0,
+      "drain_deadline": 1.0,
+      "epoch": 17,
+      "epoch_conflicts": 0,
+      "generation": 133,
+      "late_applies": 0,
+      "late_settles": 0,
+      "migrations": [
+        {
+          "direction": "B->A",
+          "duration": 0.1059,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 13,
+              "from": "B",
+              "shard": 3,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1058,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 14,
+              "from": "B",
+              "shard": 4,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1052,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 15,
+              "from": "B",
+              "shard": 5,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1054,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 16,
+              "from": "B",
+              "shard": 6,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1061,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 17,
+              "from": "B",
+              "shard": 7,
+              "to": "A"
+            }
+          ]
+        }
+      ],
+      "mirror_mode": "state-copy",
+      "mirrored": 0,
+      "seal_mode": "drain",
+      "shards": {
+        "0": {
+          "epoch": 10,
+          "history": [
+            {
+              "at": 1421196.82,
+              "epoch": 2,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421196.95,
+              "epoch": 2,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421198.159,
+              "epoch": 10,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421198.264,
+              "epoch": 10,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 0,
+          "target": ""
+        },
+        "1": {
+          "epoch": 11,
+          "history": [
+            {
+              "at": 1421196.82,
+              "epoch": 3,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421196.95,
+              "epoch": 3,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421198.265,
+              "epoch": 11,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421198.381,
+              "epoch": 11,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 1,
+          "target": ""
+        },
+        "2": {
+          "epoch": 12,
+          "history": [
+            {
+              "at": 1421196.82,
+              "epoch": 4,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421196.95,
+              "epoch": 4,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421198.382,
+              "epoch": 12,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421198.486,
+              "epoch": 12,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 2,
+          "target": ""
+        },
+        "3": {
+          "epoch": 13,
+          "history": [
+            {
+              "at": 1421196.82,
+              "epoch": 5,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421196.95,
+              "epoch": 5,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421198.487,
+              "epoch": 13,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421198.592,
+              "epoch": 13,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 3,
+          "target": ""
+        },
+        "4": {
+          "epoch": 14,
+          "history": [
+            {
+              "at": 1421196.82,
+              "epoch": 6,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421196.95,
+              "epoch": 6,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421198.593,
+              "epoch": 14,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421198.697,
+              "epoch": 14,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 4,
+          "target": ""
+        },
+        "5": {
+          "epoch": 15,
+          "history": [
+            {
+              "at": 1421196.82,
+              "epoch": 7,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421196.95,
+              "epoch": 7,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421198.699,
+              "epoch": 15,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421198.803,
+              "epoch": 15,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 5,
+          "target": ""
+        },
+        "6": {
+          "epoch": 16,
+          "history": [
+            {
+              "at": 1421196.82,
+              "epoch": 8,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421196.95,
+              "epoch": 8,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421198.804,
+              "epoch": 16,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421198.908,
+              "epoch": 16,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 6,
+          "target": ""
+        },
+        "7": {
+          "epoch": 17,
+          "history": [
+            {
+              "at": 1421196.82,
+              "epoch": 9,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421196.95,
+              "epoch": 9,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421198.909,
+              "epoch": 17,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421199.014,
+              "epoch": 17,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 7,
+          "target": ""
+        }
+      },
+      "suppressed": 0,
+      "unknown_settles": 0,
+      "view_states": {
+        "settled_applied": 48
+      },
+      "views": 48
+    },
+    "double_applies": [],
+    "p50_ms": 71.7,
+    "p99_ms": 117.9,
+    "mean_ms": 73.5,
+    "torn_down": 32,
+    "ledger_lookups": 49,
+    "upstream_dials": 2,
+    "upstream_reuse": 59
+  },
+  {
+    "ops": 48,
+    "attempts": 68,
+    "first_try_ok": 44,
+    "reconnects": 11,
+    "op_latencies": [
+      0.07218455709517002,
+      0.07177904294803739,
+      0.07212943793274462,
+      0.07185095292516053,
+      0.07179209403693676,
+      0.0715667640324682,
+      0.07127530104480684,
+      0.07131353416480124,
+      0.07124196412041783,
+      0.07198099698871374,
+      0.07201240304857492,
+      0.07174805994145572,
+      0.071535729104653,
+      0.055761246010661125,
+      0.11894747195765376,
+      0.07141964486800134,
+      0.07158512901514769,
+      0.0722017060033977,
+      0.07121670991182327,
+      0.07148810289800167,
+      0.0721974519547075,
+      0.07187471794895828,
+      0.07263513281941414,
+      0.07156436401419342,
+      0.07237263908609748,
+      0.0716008038725704,
+      0.07198997307568789,
+      0.07265028217807412,
+      0.0713751649018377,
+      0.054998251842334867,
+      0.07161364611238241,
+      0.073997613042593,
+      0.07305696210823953,
+      0.0721936309710145,
+      0.07266682805493474,
+      0.07212939695455134,
+      0.07192550599575043,
+      0.07264640112407506,
+      0.07141655194573104,
+      0.07127173012122512,
+      0.0715814910363406,
+      0.07211197703145444,
+      0.0718683060258627,
+      0.07180565898306668,
+      0.07160049909725785,
+      0.07215278595685959,
+      0.07178927795030177,
+      0.07223462220281363,
+      0.07143008708953857,
+      0.07195580191910267
+    ],
+    "failed_ops": 2,
+    "switch_refusals": 6,
+    "fence_refusals": 14,
+    "late": 0,
+    "served_A": 33,
+    "served_B": 15,
+    "served_?": 0,
+    "strategy": "conn",
+    "mode": "drain",
+    "proxyA": {
+      "closed_conns": 32,
+      "fenced_responses": 14,
+      "generation": 134,
+      "late_responses": 0,
+      "map_fetches": 49,
+      "name": "A",
+      "notifications": 32,
+      "open_client_conns": 1,
+      "pools": {
+        "A": {
+          "failures": 0,
+          "idle": 1,
+          "opened": 1,
+          "reused": 41
+        },
+        "B": {
+          "failures": 0,
+          "idle": 1,
+          "opened": 1,
+          "reused": 19
+        }
+      },
+      "reads": 0,
+      "redirects_absorbed": 0,
+      "requests": 68,
+      "retries": 0,
+      "shards": {
+        "0": {
+          "epoch": 10,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "1": {
+          "epoch": 11,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "2": {
+          "epoch": 12,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "3": {
+          "epoch": 13,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "4": {
+          "epoch": 14,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "5": {
+          "epoch": 15,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "6": {
+          "epoch": 16,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "7": {
+          "epoch": 17,
+          "owner": "A",
+          "phase": "stable"
+        }
+      },
+      "short_circuits": 12,
+      "snapshot_generation": 134,
+      "strategy": "conn",
+      "suppressed": 0,
+      "switch_refusals": 6,
+      "timeouts": 0,
+      "upstream_errors": 0,
+      "views": 50,
+      "writes": 68
+    },
+    "ledger": {
+      "control_calls": {
+        "map": 98,
+        "notify": 64,
+        "register": 62,
+        "settle": 50
+      },
+      "double_settles": 0,
+      "drain_deadline": 1.0,
+      "epoch": 17,
+      "epoch_conflicts": 0,
+      "generation": 134,
+      "late_applies": 0,
+      "late_settles": 0,
+      "migrations": [
+        {
+          "direction": "B->A",
+          "duration": 0.1059,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 13,
+              "from": "B",
+              "shard": 3,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1078,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 14,
+              "from": "B",
+              "shard": 4,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1069,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 15,
+              "from": "B",
+              "shard": 5,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1056,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 16,
+              "from": "B",
+              "shard": 6,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1064,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 17,
+              "from": "B",
+              "shard": 7,
+              "to": "A"
+            }
+          ]
+        }
+      ],
+      "mirror_mode": "state-copy",
+      "mirrored": 0,
+      "seal_mode": "drain",
+      "shards": {
+        "0": {
+          "epoch": 10,
+          "history": [
+            {
+              "at": 1421201.776,
+              "epoch": 2,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421201.897,
+              "epoch": 2,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421203.109,
+              "epoch": 10,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421203.213,
+              "epoch": 10,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 0,
+          "target": ""
+        },
+        "1": {
+          "epoch": 11,
+          "history": [
+            {
+              "at": 1421201.776,
+              "epoch": 3,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421201.897,
+              "epoch": 3,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421203.214,
+              "epoch": 11,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421203.343,
+              "epoch": 11,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 1,
+          "target": ""
+        },
+        "2": {
+          "epoch": 12,
+          "history": [
+            {
+              "at": 1421201.776,
+              "epoch": 4,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421201.897,
+              "epoch": 4,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421203.344,
+              "epoch": 12,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421203.448,
+              "epoch": 12,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 2,
+          "target": ""
+        },
+        "3": {
+          "epoch": 13,
+          "history": [
+            {
+              "at": 1421201.776,
+              "epoch": 5,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421201.897,
+              "epoch": 5,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421203.45,
+              "epoch": 13,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421203.554,
+              "epoch": 13,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 3,
+          "target": ""
+        },
+        "4": {
+          "epoch": 14,
+          "history": [
+            {
+              "at": 1421201.776,
+              "epoch": 6,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421201.897,
+              "epoch": 6,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421203.556,
+              "epoch": 14,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421203.662,
+              "epoch": 14,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 4,
+          "target": ""
+        },
+        "5": {
+          "epoch": 15,
+          "history": [
+            {
+              "at": 1421201.776,
+              "epoch": 7,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421201.897,
+              "epoch": 7,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421203.664,
+              "epoch": 15,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421203.769,
+              "epoch": 15,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 5,
+          "target": ""
+        },
+        "6": {
+          "epoch": 16,
+          "history": [
+            {
+              "at": 1421201.776,
+              "epoch": 8,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421201.897,
+              "epoch": 8,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421203.77,
+              "epoch": 16,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421203.874,
+              "epoch": 16,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 6,
+          "target": ""
+        },
+        "7": {
+          "epoch": 17,
+          "history": [
+            {
+              "at": 1421201.776,
+              "epoch": 9,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421201.897,
+              "epoch": 9,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421203.876,
+              "epoch": 17,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421203.981,
+              "epoch": 17,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 7,
+          "target": ""
+        }
+      },
+      "suppressed": 0,
+      "unknown_settles": 0,
+      "view_states": {
+        "settled_applied": 48,
+        "settled_refused": 1
+      },
+      "views": 49
+    },
+    "double_applies": [],
+    "p50_ms": 71.8,
+    "p99_ms": 118.9,
+    "mean_ms": 72.2,
+    "torn_down": 32,
+    "ledger_lookups": 49,
+    "upstream_dials": 2,
+    "upstream_reuse": 60
+  },
+  {
+    "ops": 49,
+    "attempts": 66,
+    "first_try_ok": 45,
+    "reconnects": 11,
+    "op_latencies": [
+      0.0726781280245632,
+      0.07221870590001345,
+      0.0716115259565413,
+      0.07193813612684608,
+      0.07152097509242594,
+      0.07136404514312744,
+      0.0710988100618124,
+      0.07119580102153122,
+      0.0720991468988359,
+      0.07233392493799329,
+      0.07181158196181059,
+      0.0712969801388681,
+      0.0721228220500052,
+      0.056346268160268664,
+      0.10639454587362707,
+      0.07262599794194102,
+      0.07163325510919094,
+      0.07178065599873662,
+      0.07157145999372005,
+      0.07111552404239774,
+      0.07206980092450976,
+      0.07231283001601696,
+      0.07148336712270975,
+      0.072311817901209,
+      0.07188158109784126,
+      0.07313647493720055,
+      0.07166118011809886,
+      0.07251753797754645,
+      0.07307619997300208,
+      0.11677535204216838,
+      0.07328334893099964,
+      0.07334780087694526,
+      0.0729190690908581,
+      0.0728181058075279,
+      0.07161566289141774,
+      0.07276146486401558,
+      0.07182606612332165,
+      0.07168977218680084,
+      0.0712191560305655,
+      0.07175357290543616,
+      0.07164967595599592,
+      0.07172611798159778,
+      0.07189142401330173,
+      0.07149103004485369,
+      0.07140560098923743,
+      0.07118259486742318,
+      0.07149237603880465,
+      0.07179668196476996,
+      0.07201219000853598,
+      0.07132374099455774
+    ],
+    "failed_ops": 1,
+    "switch_refusals": 5,
+    "fence_refusals": 12,
+    "late": 0,
+    "served_A": 34,
+    "served_B": 15,
+    "served_?": 0,
+    "strategy": "conn",
+    "mode": "drain",
+    "proxyA": {
+      "closed_conns": 32,
+      "fenced_responses": 12,
+      "generation": 133,
+      "late_responses": 0,
+      "map_fetches": 50,
+      "name": "A",
+      "notifications": 32,
+      "open_client_conns": 1,
+      "pools": {
+        "A": {
+          "failures": 0,
+          "idle": 1,
+          "opened": 1,
+          "reused": 41
+        },
+        "B": {
+          "failures": 0,
+          "idle": 1,
+          "opened": 1,
+          "reused": 18
+        }
+      },
+      "reads": 0,
+      "redirects_absorbed": 0,
+      "requests": 66,
+      "retries": 0,
+      "shards": {
+        "0": {
+          "epoch": 10,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "1": {
+          "epoch": 11,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "2": {
+          "epoch": 12,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "3": {
+          "epoch": 13,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "4": {
+          "epoch": 14,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "5": {
+          "epoch": 15,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "6": {
+          "epoch": 16,
+          "owner": "A",
+          "phase": "stable"
+        },
+        "7": {
+          "epoch": 17,
+          "owner": "A",
+          "phase": "stable"
+        }
+      },
+      "short_circuits": 11,
+      "snapshot_generation": 133,
+      "strategy": "conn",
+      "suppressed": 0,
+      "switch_refusals": 5,
+      "timeouts": 0,
+      "upstream_errors": 0,
+      "views": 50,
+      "writes": 66
+    },
+    "ledger": {
+      "control_calls": {
+        "map": 100,
+        "notify": 64,
+        "register": 61,
+        "settle": 49
+      },
+      "double_settles": 0,
+      "drain_deadline": 1.0,
+      "epoch": 17,
+      "epoch_conflicts": 0,
+      "generation": 133,
+      "late_applies": 0,
+      "late_settles": 0,
+      "migrations": [
+        {
+          "direction": "B->A",
+          "duration": 0.1054,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 13,
+              "from": "B",
+              "shard": 3,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1075,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 14,
+              "from": "B",
+              "shard": 4,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1066,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 15,
+              "from": "B",
+              "shard": 5,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1051,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 16,
+              "from": "B",
+              "shard": 6,
+              "to": "A"
+            }
+          ]
+        },
+        {
+          "direction": "B->A",
+          "duration": 0.1062,
+          "mode": "drain",
+          "shards": [
+            {
+              "copied": 0,
+              "drain": {
+                "deadline_hit": false,
+                "forced": 0,
+                "mode": "drain",
+                "pending_at_seal": 0,
+                "waited": 0.0
+              },
+              "epoch": 17,
+              "from": "B",
+              "shard": 7,
+              "to": "A"
+            }
+          ]
+        }
+      ],
+      "mirror_mode": "state-copy",
+      "mirrored": 0,
+      "seal_mode": "drain",
+      "shards": {
+        "0": {
+          "epoch": 10,
+          "history": [
+            {
+              "at": 1421206.765,
+              "epoch": 2,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421206.883,
+              "epoch": 2,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421208.092,
+              "epoch": 10,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421208.195,
+              "epoch": 10,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 0,
+          "target": ""
+        },
+        "1": {
+          "epoch": 11,
+          "history": [
+            {
+              "at": 1421206.765,
+              "epoch": 3,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421206.883,
+              "epoch": 3,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421208.196,
+              "epoch": 11,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421208.323,
+              "epoch": 11,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 1,
+          "target": ""
+        },
+        "2": {
+          "epoch": 12,
+          "history": [
+            {
+              "at": 1421206.765,
+              "epoch": 4,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421206.883,
+              "epoch": 4,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421208.324,
+              "epoch": 12,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421208.431,
+              "epoch": 12,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 2,
+          "target": ""
+        },
+        "3": {
+          "epoch": 13,
+          "history": [
+            {
+              "at": 1421206.765,
+              "epoch": 5,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421206.883,
+              "epoch": 5,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421208.432,
+              "epoch": 13,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421208.536,
+              "epoch": 13,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 3,
+          "target": ""
+        },
+        "4": {
+          "epoch": 14,
+          "history": [
+            {
+              "at": 1421206.765,
+              "epoch": 6,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421206.883,
+              "epoch": 6,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421208.537,
+              "epoch": 14,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421208.643,
+              "epoch": 14,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 4,
+          "target": ""
+        },
+        "5": {
+          "epoch": 15,
+          "history": [
+            {
+              "at": 1421206.765,
+              "epoch": 7,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421206.883,
+              "epoch": 7,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421208.645,
+              "epoch": 15,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421208.75,
+              "epoch": 15,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 5,
+          "target": ""
+        },
+        "6": {
+          "epoch": 16,
+          "history": [
+            {
+              "at": 1421206.765,
+              "epoch": 8,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421206.883,
+              "epoch": 8,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421208.751,
+              "epoch": 16,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421208.855,
+              "epoch": 16,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 6,
+          "target": ""
+        },
+        "7": {
+          "epoch": 17,
+          "history": [
+            {
+              "at": 1421206.765,
+              "epoch": 9,
+              "event": "migrating",
+              "from": "A",
+              "to": "B"
+            },
+            {
+              "at": 1421206.883,
+              "epoch": 9,
+              "event": "published",
+              "to": "B"
+            },
+            {
+              "at": 1421208.856,
+              "epoch": 17,
+              "event": "migrating",
+              "from": "B",
+              "to": "A"
+            },
+            {
+              "at": 1421208.961,
+              "epoch": 17,
+              "event": "published",
+              "to": "A"
+            }
+          ],
+          "owner": "A",
+          "phase": "stable",
+          "shard": 7,
+          "target": ""
+        }
+      },
+      "suppressed": 0,
+      "unknown_settles": 0,
+      "view_states": {
+        "settled_applied": 49
+      },
+      "views": 49
+    },
+    "double_applies": [],
+    "p50_ms": 71.8,
+    "p99_ms": 116.8,
+    "mean_ms": 73.2,
+    "torn_down": 32,
+    "ledger_lookups": 50,
+    "upstream_dials": 2,
+    "upstream_reuse": 59
+  }
+]
